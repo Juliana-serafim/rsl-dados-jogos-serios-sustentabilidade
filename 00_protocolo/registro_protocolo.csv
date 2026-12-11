@@ -42,7 +42,7 @@ PRISMA 2020",
 ,30/11/2026,Decisão de relato,Fluxograma,As 348 duplicatas contam como removidas no Rayyan,Simplificar o fluxograma,348
 ,30/11/2026,Decisão de relato,Planilha,Incluídos não recebem justificativa na planilha de texto completo; a argumentação fica na extração e na Discussão,O PRISMA pede o motivo só para os excluídos,
 ,30/11/2026,Decisão de relato,Fluxograma,"Nome ""busca por referências e citações""; a caixa de identificação de outros métodos mostra só os totais (349 e 2 relatos); a divisão OpenAlex/manual fica no texto",Clareza,
-,30/11/2026,Registro do processo,Seleção,Seleção fechada e fluxograma PRISMA 2020 final (versão 7),,"20 estudos em 25 relatos (bases: 18 relatos de 17 estudos; outros métodos: 7 relatos, 3 estudos novos)"
+,30/11/2026,Registro do processo,Seleção,Seleção fechada e fluxograma PRISMA 2020 final (versão 7),"20 estudos em 24 relatos (bases: 18 relatos de 17 estudos; outros métodos: 6 relatos, 3 estudos novos)"
 ,30/11/2026,Esclarecimento,Extração,"Regra da coluna Simulação e tomada de decisão: Sim quando o jogo simula um sistema cujo estado muda com as decisões do jogador; Não quando o jogador responde, explora ou executa ações com certo e errado",Escrita a partir das marcações já feitas; vale para todos,Sim em 7 dos 17 estudos das bases (8 dos 20 com o S22)
 ,30/11/2026,Esclarecimento,Extração,"Categorias de mecânica: Ação/Arcade vira categoria própria (S13, S20, S24); uma categoria nova só com 2 ou mais estudos; ""Outro"" sempre vem com a descrição",Não esconder a diversidade das mecânicas,
 ,30/11/2026,Esclarecimento,Extração,"Formulário com coluna de inconsistências internas dos estudos e avaliação de qualidade Q1 a Q6 (sim, parcial, não)",Registrar problemas de relato sem excluir estudos,
