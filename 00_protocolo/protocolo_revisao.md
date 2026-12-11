@@ -4,7 +4,7 @@
 **Autora:** Juliana Serafim (CIn-UFPE) · **Orientador:** Luiz Augusto de Macedo Morais
 **Versão 1:** 11/11/2026, elaborada antes das buscas. A revisão não foi registrada em base de registros.
 
-> **Nota sobre esta versão.** Este texto foi tirado do documento de trabalho da autora. Alguns trechos já trazem esclarecimentos feitos depois, durante a seleção: o código E8 e partes da definição refinada do E5. A data, o tipo e o motivo de cada mudança estão em `registro_protocolo.xlsx`, nesta mesma pasta.
+> **Nota sobre esta versão.** Este texto foi tirado do documento de trabalho da autora. Alguns trechos já trazem esclarecimentos feitos depois, durante a seleção: o código E8 e partes da definição refinada do E5. A data, o tipo e o motivo de cada mudança estão em `registro_protocolo.csv`, nesta mesma pasta.
 
 ## Pergunta de pesquisa
 
