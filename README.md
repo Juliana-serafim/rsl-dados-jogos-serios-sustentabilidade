@@ -17,9 +17,9 @@ A revisão segue a diretriz PRISMA 2020. Ela investiga como estudos empíricos p
 | Duplicatas ou já avaliados | 348 (removidas no Rayyan) | 13 |
 | Triados por título e resumo | 960 | 336 |
 | Avaliados no texto completo | 63 | 22 |
-| Incluídos | 18 relatos de 17 estudos | 7 relatos (3 estudos novos) |
+| Incluídos | 18 relatos de 17 estudos | 6 relatos (3 estudos novos) |
 
-**Total:** 20 estudos, em 25 relatos.
+**Total:** 20 estudos, em 24 relatos.
 
 ## Estrutura do repositório
 
