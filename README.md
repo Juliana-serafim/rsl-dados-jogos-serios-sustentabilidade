@@ -24,7 +24,6 @@ A revisão segue a diretriz PRISMA 2020. Ela investiga como estudos empíricos p
 ## Estrutura do repositório
 
 ```
-README.md
 00_protocolo/
     protocolo_revisao.md            protocolo de 11/11/2026: pergunta, critérios, fontes, strings, síntese
     registro_protocolo.xlsx         desvios, esclarecimentos e decisões, com data, tipo, motivo e seção do artigo
