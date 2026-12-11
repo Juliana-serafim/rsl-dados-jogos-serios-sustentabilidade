@@ -74,16 +74,16 @@ As definições operacionais de jogo digital, domínio ambiental, dados de inter
 | Identificação | ID do estudo, relatos, ano do primeiro relato, país, veículo |
 | Contexto | Jogo, tema ambiental, plataforma (computador, celular, RV, RA, realidade mista), público, amostra (recrutados e analisados), contexto de uso, desenho do estudo, **modo de jogo e unidade de análise** (individual ou colaborativo; aluno, equipe ou sessão) |
 | Gênero | **Mecânica central:** Simulação e gestão, Quiz, Quebra-cabeça, Narrativa/RPG/exploração, Ação/Arcade ou Outro (sempre com descrição). Uma categoria nova só foi criada com 2 ou mais estudos. **Simulação e tomada de decisão:** Sim quando o jogo simula um sistema (ecológico, econômico, energético) cujo estado muda com as decisões do jogador ao longo da partida; Não quando o jogador responde, explora ou executa ações com certo e errado |
-| SQ1. Dados | Tipos de dado de interação (eventos, decisões, pontuação, tempo, trajetórias, artefatos, sensores, **comunicação e discurso**); ferramenta ou arquitetura de coleta; granularidade; dados coletados mas não analisados |
+| SQ1. Dados | Tipos de dado de interação (eventos, decisões, pontuação, tempo, trajetórias, artefatos, sensores, **comunicação e discurso**); ferramenta ou arquitetura de coleta; granularidade; dados coletados mas não analisados (coluna BR) |
 | SQ2. Métricas | Métricas derivadas; **técnica de derivação** (contagem ou fórmula, agrupamento, mineração de sequências, modelo estatístico, aprendizado de máquina, redes bayesianas, análise de redes, qualitativa); regra de cálculo; dimensão de aprendizagem (cognitiva, afetiva, comportamental, **social ou colaborativa**); construto medido; **definição do alvo** (ganho, mediana, limiar) |
-| SQ3. Validação | **Validou?** Sim / Não. **Como:** pré e pós-teste, grupo de comparação, correlação com medida externa, grupos contrastantes. **Resultado:** Confirmou (favorável sem ressalvas), Parcial (só parte das métricas se relaciona com a referência, relação só no pós-teste, acurácia modesta, sem teste estatístico ou sem correlação por participante), Falhou (sem relação com a referência), Não testada. Instrumento de critério; análise estatística; medida de desempenho ou efeito; **linha de base do modelo** (comparador trivial, como a classe majoritária); desenho do estudo |
+| SQ3. Validação |  **Como:** pré e pós-teste, grupo de comparação, correlação com medida externa, grupos contrastantes. **Resultado da validação** (coluna BS): Favorável (sem ressalvas), Parcial (só parte das métricas se relaciona com a referência, relação só no pós-teste, acurácia modesta, sem teste estatístico ou sem correlação por participante), Falhou (sem relação com a referência), Não testada. Instrumento de critério; análise estatística; medida de desempenho ou efeito |
 | SQ4. Mecânicas | Mecânica ligada à métrica (só quando o estudo mostra que a métrica vem dos eventos daquela mecânica); se é gestão de recursos; tipo (escassez, *trade-off*, consequências ao longo do tempo) |
 | Qualidade | Q1 a Q8, pontuadas como Sim (1), Parcial (0,5) ou Não (0), com justificativa; a nota total soma as oito (0 a 8) |
 | Relatos | Quantidade de relatos; referências R1 a Rn; relato principal; sobreposição de amostras. Em cada resposta, a informação traz o relato de origem (Rn) e a página |
 | Evidência | Página ou trecho de origem de cada informação |
-| Inconsistências | Problemas internos do estudo (por exemplo, números diferentes entre texto e tabela) |
+| Inconsistências | Inconsistências internas (coluna BT): números, rótulos ou conclusões que não fecham dentro do relato (por exemplo, números diferentes entre texto e tabela) |
 
-Informação ausente no artigo foi registrada como **não informado** (NI), sem dedução; **não se aplica** marca um campo sem sentido para o estudo.
+Informação ausente no artigo foi registrada como **não informado** (NI), sem dedução; **não se aplica** (NA) marca um campo sem sentido para o estudo.
 
 **Perguntas de qualidade** (Q1 a Q6 avaliam o relato; Q7 e Q8 foram acrescentadas no piloto):
 - Q1: O objetivo ou a pergunta do estudo está explícito?
