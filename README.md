@@ -41,7 +41,7 @@ A revisão segue a diretriz PRISMA 2020. Ela investiga como estudos empíricos p
     extracao_dados.xlsx             formulário de extração preenchido para os 20 estudos e avaliação de qualidade
 05_prisma/
     fluxograma_prisma.pdf           fluxograma PRISMA 2020
-    checklist_prisma_2020.xlsx      checklist PRISMA 2020 com a seção do artigo onde cada item é relatado
+    checklist_prisma_2020.csv      checklist PRISMA 2020 com a seção do artigo onde cada item é relatado
 ```
 
 ## Como ler as planilhas
