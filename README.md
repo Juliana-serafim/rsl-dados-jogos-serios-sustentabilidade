@@ -34,7 +34,8 @@ README.md
     excluidos_conjunto_referencia.xlsx   estudos do gabarito excluídos, com o motivo
     strings_finais.md               string exata de cada base, com data, filtros e nº de registros
 02_triagem/
-    triagem_titulo_resumo.csv       os 960 registros, com decisão (incluir, talvez, excluir) e código
+    triagem_titulo_resumo.csv       os 960 registros, com decisão (incluir, talvez, excluir)
+    triagem_texto_completo.csv      os 68 artigos lidos com decisão (incluir, talvez, excluir), quando aplicável código de exclusão e justificativa 
 03_referencias_citacoes/
     referencias_citacoes.csv        os 349 registros obtidos através das referências e citações dos artigos incluídos com decisões
 04_extracao/
